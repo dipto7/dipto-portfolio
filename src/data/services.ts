@@ -1,4 +1,4 @@
-/** `icon` picks one of the line icons in src/components/Icon.astro. */
+/** `icon` picks one of the line icons in src/components/Icon.tsx. */
 export type Service = {
   title: string;
   text: string;

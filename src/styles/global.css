@@ -232,3 +232,42 @@ html.menu-open {
   content-visibility: auto;
   contain-intrinsic-size: auto 1000px;
 }
+/* About */
+  /* Hover a word to highlight it. !important beats the colour set by the scroll animation. */
+  .fill-word {
+    background: linear-gradient(var(--color-lime), var(--color-lime)) center 45% / 100% 0 no-repeat;
+    transition:
+      color 0.25s ease,
+      background-size 0.25s ease;
+  }
+  @media (hover: hover) {
+    .fill-word:hover {
+      color: var(--color-ink) !important;
+      background-size: 100% 0.74em;
+    }
+  }
+
+/* Contact */
+  @media (prefers-reduced-motion: no-preference) {
+    .spinner {
+      animation: spin 0.8s linear infinite;
+    }
+  }
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+/* Field */
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    box-shadow: 0 2px 0 0 var(--color-ink);
+  }
+
+/* Hero */
+  .hero-grid {
+    background-image: radial-gradient(circle, rgb(255 255 255 / 0.16) 1px, transparent 1.5px);
+    background-size: 28px 28px;
+  }

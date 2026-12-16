@@ -1,4 +1,3 @@
----
 /** Simple line icons drawn for this site (24 × 24 grid, stroke = currentColor). */
 export type IconName =
   | "pen"
@@ -19,10 +18,10 @@ export type IconName =
 
 interface Props {
   name: IconName;
-  class?: string;
+  className?: string;
   strokeWidth?: number;
 }
-const { name, class: className = "size-6", strokeWidth = 1.6 } = Astro.props;
+
 
 const paths: Record<IconName, string> = {
   pen: '<path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20z"/><path d="M13.5 7.5l3 3"/>',
@@ -41,16 +40,19 @@ const paths: Record<IconName, string> = {
   rocket: '<path d="M14 4c3.5 0 6 2.5 6 6-2 3-5 5.5-8 7l-5-5c1.5-3 4-6 7-8z"/><path d="M7 12l-3 1 2 2M12 17l-1 3-2-2"/><circle cx="15" cy="9" r="1.5"/>',
   chart: '<path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/>',
 };
----
 
-<svg
-  class={className}
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width={strokeWidth}
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  aria-hidden="true"
-  set:html={paths[name]}
-/>
+export default function Icon({ name, className = "size-6", strokeWidth = 1.6 }: Props) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      dangerouslySetInnerHTML={{ __html: paths[name] }}
+    />
+  );
+}

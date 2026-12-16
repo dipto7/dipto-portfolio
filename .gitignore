@@ -1,6 +1,8 @@
 # build output
 dist/
-.astro/
+.next/
+out/
+next-env.d.ts
 .wrangler/
 
 # dependencies
@@ -17,3 +19,4 @@ npm-debug.log*
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+AGENTS.md

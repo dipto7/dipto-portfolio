@@ -1,10 +1,10 @@
 # Nahidul Islam — Portfolio
 
-Built with Astro, Tailwind CSS and GSAP. It is a static site.
+Built with React (Next.js), TypeScript, Tailwind CSS and GSAP. Exported as a static site.
 
 ## Run on your computer
 
-Double-click `start-local.bat`, or run `npm install` then `npm run dev` and open http://localhost:4321.
+Double-click `start-local.bat`, or run `npm install` then `npm run dev` and open http://localhost:3000.
 
 ## Edit
 
@@ -23,19 +23,3 @@ After changing your name run `npm run og` to rebuild the social preview image.
 https://dipto7.github.io/dipto-portfolio/
 
 Every push to `main` publishes the site (see `.github/workflows/deploy.yml`).
-
-## Other option: Vercel
-
-1. Create an empty repository on GitHub.
-2. In this folder run:
-   ```
-   git init
-   git add .
-   git commit -m "Portfolio"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-   git push -u origin main
-   ```
-3. On vercel.com choose "Add New > Project", import the repository and press Deploy.
-
-GitHub Pages also works, but needs extra setup (`site` and `base` in `astro.config.mjs`), so Vercel is easier.

@@ -1,18 +1,20 @@
----
+import Icon from "./Icon";
+import { cx } from "../lib/cx";
 /**
  * Pill button with a separate round arrow — the signature button of this design.
  * variant: "dark" (ink), "light" (white, for dark backgrounds), "lime", "outline"
  */
-import Icon from "./Icon.astro";
 
 interface Props {
+  children?: React.ReactNode;
   href: string;
   variant?: "dark" | "light" | "lime" | "outline";
   size?: "md" | "lg";
-  class?: string;
+  className?: string;
   [key: string]: unknown;
 }
-const { href, variant = "dark", size = "md", class: className, ...rest } = Astro.props;
+
+export default function PillButton({ href, variant = "dark", size = "md", className, children, ...rest }: Props) {
 
 const look = {
   dark: "bg-ink text-paper border-ink",
@@ -22,20 +24,23 @@ const look = {
 }[variant];
 const pad = size === "lg" ? "h-14 px-8 text-[0.875rem]" : "h-12 px-6 text-[0.8125rem]";
 const dot = size === "lg" ? "size-14" : "size-12";
----
-
-<a href={href} class:list={["group inline-flex items-center", className]} {...rest}>
-  <span class:list={["inline-flex items-center rounded-full border font-bold tracking-[0.04em] uppercase", look, pad]}>
-    <slot />
+  return (
+    <>
+<a href={href} className={cx(["group inline-flex items-center", className])} {...rest}>
+  <span className={cx(["inline-flex items-center rounded-full border font-bold tracking-[0.04em] uppercase", look, pad])}>
+    {children}
   </span>
   <span
-    class:list={[
+    className={cx([
       "-ml-px inline-flex shrink-0 items-center justify-center rounded-full border transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:rotate-45 motion-reduce:transition-none",
       look,
       dot,
-    ]}
+    ])}
     aria-hidden="true"
   >
-    <Icon name="arrow-up-right" class="size-5" />
+    <Icon name="arrow-up-right" className="size-5" />
   </span>
 </a>
+    </>
+  );
+}
