@@ -9,6 +9,8 @@ export default defineConfig({
   // Your live address. Used for the canonical URL, Open Graph tags and the sitemap.
   // Change it in src/data/site.ts.
   site: site.url,
+  // GitHub Pages serves the site from a sub-folder (/dipto-portfolio); the workflow sets this.
+  base: process.env.BASE_PATH || "/",
   output: "static",
   trailingSlash: "ignore",
   build: { inlineStylesheets: "always" },

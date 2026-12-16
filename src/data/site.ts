@@ -3,14 +3,16 @@
  * Used across the whole site (header, footer, contact, SEO tags).
  */
 
-// On Vercel the live address is filled in automatically while building.
-// For GitHub Pages or your own domain, change the second value.
+// GitHub Pages and Vercel fill in the live address while building.
+// For your own domain, change the last value.
 const vercelHost = typeof process !== "undefined" ? process.env.VERCEL_PROJECT_PRODUCTION_URL : undefined;
+
+const pagesUrl = typeof process !== "undefined" ? process.env.PAGES_URL : undefined;
 
 export const site = {
   name: "Nahidul Islam",
   tagline: "UI/UX Designer, Web Designer & Front-End Developer",
-  url: vercelHost ? `https://${vercelHost}` : "https://nahidulislam.vercel.app",
+  url: pagesUrl ?? (vercelHost ? `https://${vercelHost}` : "https://dipto7.github.io/dipto-portfolio"),
   description:
     "Nahidul Islam is a UI/UX Designer, Web Designer and Front-End Developer in Dhaka, building web and mobile products with React and Next.js.",
 

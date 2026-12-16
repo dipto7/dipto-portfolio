@@ -14,8 +14,11 @@ interface Props {
 
 const { title = `${site.name} — ${site.tagline}`, description = site.description, noindex = false } = Astro.props;
 
+// Start of every file link: "/" normally, "/dipto-portfolio/" on GitHub Pages
+const root = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const absolute = (file: string) => new URL(root + file, Astro.site ?? site.url).href;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
-const ogImage = new URL("/og-image.png", Astro.site ?? site.url).href;
+const ogImage = absolute("og-image.png");
 
 const organization = {
   "@context": "https://schema.org",
@@ -23,7 +26,7 @@ const organization = {
   jobTitle: site.tagline,
   name: site.name,
   url: site.url,
-  image: new URL("/icon-512.png", site.url).href,
+  image: absolute("icon-512.png"),
   email: site.email,
   description: site.description,
   address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "BD" },
@@ -42,10 +45,10 @@ const organization = {
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#121212" />
 
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" href={`${root}favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={`${root}favicon-32.png`} sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href={`${root}apple-touch-icon.png`} />
+    <link rel="sitemap" href={`${root}sitemap-index.xml`} />
 
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />

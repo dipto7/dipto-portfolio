@@ -18,7 +18,13 @@ Double-click `start-local.bat`, or run `npm install` then `npm run dev` and open
 
 After changing your name run `npm run og` to rebuild the social preview image.
 
-## Put it online (Vercel)
+## Live site (GitHub Pages)
+
+https://dipto7.github.io/dipto-portfolio/
+
+Every push to `main` publishes the site (see `.github/workflows/deploy.yml`).
+
+## Other option: Vercel
 
 1. Create an empty repository on GitHub.
 2. In this folder run:
