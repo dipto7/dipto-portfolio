@@ -1,0 +1,106 @@
+---
+import Field from "./Field.astro";
+import Icon from "./Icon.astro";
+import Tag from "./Tag.astro";
+import { contact } from "../data/content";
+import { site, whatsappLink, emailLink } from "../data/site";
+---
+
+<section id="contact" aria-labelledby="contact-title" class="section-space bg-soft">
+  <div class="wrap grid gap-14 lg:grid-cols-12 lg:gap-6">
+    <div class="lg:col-span-5">
+      <Tag text={contact.kicker} />
+      <h2 id="contact-title" class="title-xl mt-5 max-w-[12ch]">{contact.title}</h2>
+      <p class="mt-6 max-w-[24rem] text-body">{contact.intro}</p>
+
+      <h3 class="kicker mt-12 font-sans">{contact.directTitle}</h3>
+      <ul class="mt-4 border-t border-ink/15">
+        <li class="border-b border-ink/15">
+          <a href={whatsappLink} target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-5">
+            <span class="text-2xl font-medium tracking-[-0.02em] md:text-3xl">{contact.whatsappLabel}</span>
+            <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-lime transition-transform duration-500 group-hover:rotate-45">
+              <Icon name="arrow-up-right" class="size-5" />
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="border-b border-ink/15">
+          <a href={emailLink} class="group flex items-center justify-between gap-4 py-5">
+            <span class="min-w-0 text-2xl font-medium tracking-[-0.02em] break-all md:text-3xl">{site.email}</span>
+            <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-ink text-lime transition-transform duration-500 group-hover:rotate-45">
+              <Icon name="arrow-up-right" class="size-5" />
+            </span>
+          </a>
+        </li>
+      </ul>
+      <p class="mt-5 text-body">Based in {site.city}, {site.country}. Phone: {site.phoneLabel}</p>
+    </div>
+
+    <form
+      class="rounded-3xl bg-paper p-6 md:p-10 lg:col-span-6 lg:col-start-7"
+      action="https://api.web3forms.com/submit"
+      method="POST"
+      data-email={site.email}
+      data-contact-form
+      aria-labelledby="form-title"
+    >
+      <h3 id="form-title" class="text-3xl md:text-4xl">{contact.formTitle}</h3>
+
+      <input type="hidden" name="access_key" value={site.web3formsKey} />
+      <input type="hidden" name="subject" value={`New message from your portfolio`} />
+      <input type="hidden" name="from_name" value="Portfolio website" />
+      <!-- Honeypot: humans never see this; bots that tick it are rejected -->
+      <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+
+      <div class="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2">
+        <Field name="name" label="Your name" required autocomplete="name" />
+        <Field name="email" label="Email" type="email" required autocomplete="email" />
+        <Field name="service" label="Topic" type="select" options={contact.serviceOptions} required class="sm:col-span-2" />
+        <Field name="message" label="Your message" type="textarea" required class="sm:col-span-2" />
+      </div>
+
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+        <button type="submit" class="group inline-flex items-center disabled:cursor-wait disabled:opacity-70" data-submit>
+          <span class="inline-flex h-14 items-center gap-3 rounded-full bg-ink px-8 text-[0.875rem] font-bold tracking-[0.04em] text-paper uppercase">
+            <span data-submit-label>Send message</span>
+            <span class="spinner hidden size-4 rounded-full border-2 border-paper/30 border-t-paper" aria-hidden="true" data-submit-spinner></span>
+          </span>
+          <span class="-ml-px flex size-14 items-center justify-center rounded-full bg-ink text-lime transition-transform duration-500 group-hover:rotate-45" aria-hidden="true" data-submit-icon>
+            <Icon name="arrow-up-right" class="size-5" />
+          </span>
+        </button>
+        <p class="text-sm text-body">I only use your details to reply to you.</p>
+      </div>
+
+      <div
+        class="mt-8 hidden rounded-xl border-l-4 bg-soft px-5 py-4 data-[state=error]:border-ink data-[state=sending]:border-ink/30 data-[state=success]:border-lime"
+        role="status"
+        aria-live="polite"
+        tabindex="-1"
+        data-form-status
+        data-msg-sending={contact.messages.sending}
+        data-msg-success={contact.messages.success}
+        data-msg-error={contact.messages.error}
+      >
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .spinner {
+      animation: spin 0.8s linear infinite;
+    }
+  }
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+</style>
+
+<script>
+  import { initContactForm } from "../scripts/form";
+  initContactForm();
+</script>

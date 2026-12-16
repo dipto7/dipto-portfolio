@@ -1,0 +1,14 @@
+---
+/** "● Label" pill tag used above section titles. */
+interface Props {
+  text: string;
+  dark?: boolean;
+  class?: string;
+}
+const { text, dark = false, class: className } = Astro.props;
+---
+
+<p class:list={["tag", dark ? "text-paper/80" : "text-ink", className]}>
+  <span class:list={["size-2 rounded-full", dark ? "bg-lime" : "bg-ink"]} aria-hidden="true"></span>
+  {text}
+</p>

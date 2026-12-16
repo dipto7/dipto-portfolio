@@ -1,0 +1,30 @@
+---
+import SectionHead from "./SectionHead.astro";
+import { jobs } from "../data/experience";
+import { sections } from "../data/content";
+---
+
+<section id="experience" aria-labelledby="experience-title" class="section-space bg-paper text-ink">
+  <div class="wrap">
+    <SectionHead id="experience-title" {...sections.experience} />
+
+    <ol class="mt-12 border-t border-ink/15 lg:mt-16">
+      {
+        jobs.map((job) => (
+          <li class="grid gap-4 border-b border-ink/15 py-8 md:py-10 lg:grid-cols-12 lg:gap-6">
+            <div class="lg:col-span-3">
+              <p class="kicker inline-block rounded-full bg-lime px-3 py-1.5 text-[0.6875rem]">{job.period}</p>
+            </div>
+            <div class="lg:col-span-4">
+              <h3 class="text-2xl md:text-3xl">{job.role}</h3>
+              <p class="mt-2 font-semibold">{job.company}</p>
+            </div>
+            <ul class="list-disc space-y-2 pl-4 text-[0.9375rem] text-body lg:col-span-5">
+              {job.points.map((p) => <li>{p}</li>)}
+            </ul>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

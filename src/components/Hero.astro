@@ -1,0 +1,37 @@
+---
+import PillButton from "./PillButton.astro";
+import Icon from "./Icon.astro";
+import { hero } from "../data/content";
+
+const headline = hero.lines.join(" ").split(" ");
+const last = headline.pop();
+---
+
+<section aria-labelledby="hero-title" class="on-dark hero-grid relative overflow-hidden bg-ink text-paper">
+  <div class="wrap relative pt-14 pb-16 text-center md:pt-20 lg:pb-24">
+    <p class="tag reveal-fade mx-auto text-paper/80" style="--d:0.1s">
+      <span class="size-2 rounded-full bg-lime" aria-hidden="true"></span>
+      {hero.tag}
+    </p>
+
+    <h1 id="hero-title" class="caps reveal-fade mx-auto mt-6 max-w-[12ch] text-[clamp(3.5rem,11vw,8.5rem)] leading-[0.86] font-bold" style="--d:0.2s">
+      {headline.join(" ")}
+      <span class="mt-[0.08em] inline-block rounded-[0.12em] bg-lime px-[0.12em] pt-[0.07em] text-ink">{last}</span>
+    </h1>
+
+    <p class="reveal-fade mx-auto mt-7 max-w-[38rem] text-lg text-paper/75 md:text-xl" style="--d:0.35s">{hero.intro}</p>
+
+    <div class="reveal-fade mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-4" style="--d:0.45s">
+      <PillButton href={hero.primaryCta.href} variant="lime" size="lg">{hero.primaryCta.label}</PillButton>
+      <a href={hero.secondaryCta.href} class="link-arrow">{hero.secondaryCta.label} <Icon name="arrow-right" class="size-4" /></a>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .hero-grid {
+    background-image: radial-gradient(circle, rgb(255 255 255 / 0.16) 1px, transparent 1.5px);
+    background-size: 28px 28px;
+  }
+</style>
