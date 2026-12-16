@@ -1,0 +1,50 @@
+1:"$Sreact.fragment"
+2:"/dipto-portfolio/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:"$Sreact.suspense"
+:HL["/dipto-portfolio/_next/static/chunks/2kfv0hp5v2ijl.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"on-dark flex min-h-dvh flex-col bg-ink text-paper","children":["$","div",null,{"className":"wrap flex flex-1 flex-col justify-between py-8","children":[["$","a",null,{"href":"/dipto-portfolio/","className":"inline-flex items-center gap-2.5","aria-label":"Nahidul Islam, home","children":["$Lb","$Lc"]}],"$Ld","$Le"]}]}],null,"$Lf"]}],"p":"$@10","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/dipto-portfolio/_next/static/chunks/2kfv0hp5v2ijl.css","precedence":"next"}],["$","script","script-0",{"src":"/dipto-portfolio/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add(\"js\")"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"jobTitle\":\"UI/UX Designer, Web Designer & Front-End Developer\",\"name\":\"Nahidul Islam\",\"url\":\"https://dipto7.github.io/dipto-portfolio\",\"image\":\"https://dipto7.github.io/dipto-portfolio/icon-512.png\",\"email\":\"nahidulislamdipto1971@gmail.com\",\"description\":\"Nahidul Islam is a UI/UX Designer, Web Designer and Front-End Developer in Dhaka, building web and mobile products with React and Next.js.\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Mirpur, Dhaka\",\"addressCountry\":\"BD\"},\"sameAs\":[\"https://www.behance.net/nahidulislam_17\",\"https://dribbble.com/nahidulislam17\",\"https://www.linkedin.com/in/nahidulislam17\"]}"}}],["$","a",null,{"href":"#main","className":"sr-only z-[100] bg-ink px-4 py-3 text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"id":"main","className":"on-dark flex min-h-dvh flex-col bg-ink text-paper","children":["$","div",null,{"className":"wrap flex flex-1 flex-col justify-between py-8","children":[["$","a",null,{"href":"/dipto-portfolio/","className":"inline-flex items-center gap-2.5","aria-label":"Nahidul Islam, home","children":[["$","svg",null,{"className":"size-8 shrink-0","viewBox":"0 0 32 32","aria-hidden":"true","children":[["$","rect",null,{"width":"32","height":"32","rx":"8","fill":"#c8f31d"}],["$","path",null,{"d":"M9 22L19 10h4L13 22z","fill":"#121212"}]]}],["$","span",null,{"className":"font-display text-[1.75rem] leading-none font-semibold tracking-[0.01em] uppercase","children":"Nahidul Islam"}]]}],["$","div",null,{"children":[["$","p",null,{"className":"kicker text-lime","children":"Error 404"}],["$","h1",null,{"className":"caps mt-4 text-[clamp(5rem,18vw,16rem)] leading-[0.82]","children":["Page not",["$","br",null,{}],"found"]}],["$","p",null,{"className":"mt-6 max-w-[28rem] text-paper/75","children":"The link may be old or mistyped. Everything is on the home page."}],["$","a",null,{"href":"/dipto-portfolio/","className":"group inline-flex items-center mt-8","children":[["$","span",null,{"className":"inline-flex items-center rounded-full border font-bold tracking-[0.04em] uppercase bg-lime text-ink border-lime h-14 px-8 text-[0.875rem]","children":"Back to home"}],["$","span",null,{"className":"-ml-px inline-flex shrink-0 items-center justify-center rounded-full border transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:rotate-45 motion-reduce:transition-none bg-lime text-ink border-lime size-14","aria-hidden":"true","children":["$","svg",null,{"className":"size-5","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"<path d=\"M7 17L17 7M8 7h9v9\"/>"}}]}]]}]]}],["$","p",null,{"className":"text-sm text-mute-dark","children":["© ",2026," ","Nahidul Islam"]}]]}]}],[]]}]]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#121212"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found — Nahidul Islam"}],["$","meta","1",{"name":"description","content":"Nahidul Islam is a UI/UX Designer, Web Designer and Front-End Developer in Dhaka, building web and mobile products with React and Next.js."}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],null]}],"$L28"]}],"p":"$@29","v":null,"s":"$6"}},"u":"$@2a","b":"dxywtibCtHQcBSwkIG-iX"}
+2b:I[97367,["$2"],"OutletBoundary"]
+2d:I[27201,["$2"],"IconMark"]
+b:["$","svg",null,{"className":"size-8 shrink-0","viewBox":"0 0 32 32","aria-hidden":"true","children":[["$","rect",null,{"width":"32","height":"32","rx":"8","fill":"#c8f31d"}],["$","path",null,{"d":"M9 22L19 10h4L13 22z","fill":"#121212"}]]}]
+c:["$","span",null,{"className":"font-display text-[1.75rem] leading-none font-semibold tracking-[0.01em] uppercase","children":"Nahidul Islam"}]
+d:["$","div",null,{"children":[["$","p",null,{"className":"kicker text-lime","children":"Error 404"}],["$","h1",null,{"className":"caps mt-4 text-[clamp(5rem,18vw,16rem)] leading-[0.82]","children":["Page not",["$","br",null,{}],"found"]}],["$","p",null,{"className":"mt-6 max-w-[28rem] text-paper/75","children":"The link may be old or mistyped. Everything is on the home page."}],["$","a",null,{"href":"/dipto-portfolio/","className":"group inline-flex items-center mt-8","children":[["$","span",null,{"className":"inline-flex items-center rounded-full border font-bold tracking-[0.04em] uppercase bg-lime text-ink border-lime h-14 px-8 text-[0.875rem]","children":"Back to home"}],["$","span",null,{"className":"-ml-px inline-flex shrink-0 items-center justify-center rounded-full border transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:rotate-45 motion-reduce:transition-none bg-lime text-ink border-lime size-14","aria-hidden":"true","children":["$","svg",null,{"className":"size-5","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"<path d=\"M7 17L17 7M8 7h9v9\"/>"}}]}]]}]]}]
+e:["$","p",null,{"className":"text-sm text-mute-dark","children":["© ",2026," ","Nahidul Islam"]}]
+f:["$","$L2b",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+16:["$","link","2",{"rel":"canonical","href":"https://dipto7.github.io/dipto-portfolio/"}]
+17:["$","meta","3",{"property":"og:title","content":"Nahidul Islam — UI/UX Designer, Web Designer & Front-End Developer"}]
+18:["$","meta","4",{"property":"og:description","content":"Nahidul Islam is a UI/UX Designer, Web Designer and Front-End Developer in Dhaka, building web and mobile products with React and Next.js."}]
+19:["$","meta","5",{"property":"og:url","content":"https://dipto7.github.io/dipto-portfolio/"}]
+1a:["$","meta","6",{"property":"og:site_name","content":"Nahidul Islam"}]
+1b:["$","meta","7",{"property":"og:image","content":"https://dipto7.github.io/dipto-portfolio/og-image.png"}]
+1c:["$","meta","8",{"property":"og:image:width","content":"1200"}]
+1d:["$","meta","9",{"property":"og:image:height","content":"630"}]
+1e:["$","meta","10",{"property":"og:image:alt","content":"Nahidul Islam — UI/UX Designer, Web Designer & Front-End Developer"}]
+1f:["$","meta","11",{"property":"og:type","content":"website"}]
+20:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","13",{"name":"twitter:title","content":"Nahidul Islam — UI/UX Designer, Web Designer & Front-End Developer"}]
+22:["$","meta","14",{"name":"twitter:description","content":"Nahidul Islam is a UI/UX Designer, Web Designer and Front-End Developer in Dhaka, building web and mobile products with React and Next.js."}]
+23:["$","meta","15",{"name":"twitter:image","content":"https://dipto7.github.io/dipto-portfolio/og-image.png"}]
+24:["$","link","16",{"rel":"icon","href":"/dipto-portfolio/favicon.svg"}]
+25:["$","link","17",{"rel":"icon","href":"/dipto-portfolio/favicon-32.png","sizes":"32x32"}]
+26:["$","link","18",{"rel":"apple-touch-icon","href":"/dipto-portfolio/apple-touch-icon.png"}]
+27:["$","$L2d","19",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+6:300
+2c:null
+2a:true
+6:C
+8:"$undefined"
+5:"$undefined"
+29:"$undefined"
+10:"$undefined"
