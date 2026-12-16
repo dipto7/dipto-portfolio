@@ -3,7 +3,7 @@ export const hero = {
   tag: "Open to new opportunities",
   lines: ["I design", "useful", "products"],
   intro:
-    "I'm Nahidul Islam, a UI/UX Designer, Web Designer and Front-End Developer in Dhaka. I design clear, scalable products and build them for the web.",
+    "I'm Nahidul Islam, a UI/UX Designer, Web Designer and Front-End Developer in Dhaka. I design and build responsive, scalable SaaS and MVP products with React and Next.js.",
   primaryCta: { label: "Hire me", href: "#contact" },
   secondaryCta: { label: "See my work", href: "#work" },
 };

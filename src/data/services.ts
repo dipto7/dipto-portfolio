@@ -33,7 +33,7 @@ export const services: Service[] = [
   },
   {
     title: "Front-End Developer",
-    text: "Websites and landing pages, designed and built to convert.",
+    text: "Responsive websites, scalable SaaS apps and MVPs built with React.",
     deliverables: ["Landing pages", "E-commerce pages", "HTML, CSS & JavaScript", "React & Next.js"],
     icon: "code",
   },
