@@ -62,12 +62,12 @@ const words = about.statement.split(/(\[[^\]]+\])/).flatMap((part) =>
       </div>
 
       <!-- image + floating card -->
-      <div class="relative lg:col-span-4 lg:col-start-9">
-        <div class="relative ml-auto aspect-[4/5] w-[85%] overflow-hidden rounded-3xl bg-ink" aria-hidden="true">
+      <div class="relative flex flex-col gap-4 lg:col-span-4 lg:col-start-9 lg:block">
+        <div class="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-ink lg:ml-auto lg:aspect-[4/5] lg:w-[85%]" aria-hidden="true">
           <span class="absolute -right-16 -bottom-16 size-64 rounded-full border-[40px] border-lime"></span>
           <span class="caps absolute bottom-6 left-6 text-6xl leading-none text-paper">UX<br />UI</span>
         </div>
-        <div class="absolute -top-8 left-0 w-[62%] rounded-2xl bg-soft p-6 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)] md:p-7">
+        <div class="order-first rounded-2xl lg:absolute lg:-top-8 lg:left-0 lg:w-[62%] bg-soft p-6 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)] md:p-7">
           <Icon name="quote" class="size-6 text-ink" />
           <p class="mt-4 text-[0.9375rem] leading-snug text-body">{about.cardText}</p>
           <p class="caps mt-5 flex items-center gap-2 text-2xl leading-none">
